@@ -1,0 +1,469 @@
+{
+  "info": {
+    "_postman_id": "8962c4d7-6660-4408-9844-7ecf0bff9260",
+    "name": "Taquiya API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60658383"
+  },
+  "item": [
+    {
+      "name": "Lugar",
+      "item": [
+        {
+          "name": "GET",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idLugar\": \"L5\",\r\n  \"nombre\": \"Sala Cartuja\",\r\n  \"tipo\": \"sala\",\r\n  \"direccion\": \"Isla de la Cartuja s/n\",\r\n  \"ciudad\": \"Sevilla\",\r\n  \"aforo\": 1500,\r\n  \"telefono\": 954100005,\r\n  \"correo\": \"info@salacartuja.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar/L1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar",
+                "L1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ERROR",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar/L99",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar",
+                "L99"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Sala Cartuja Arena\",\r\n  \"tipo\": \"sala\",\r\n  \"direccion\": \"Isla de la Cartuja 10\",\r\n  \"ciudad\": \"Sevilla\",\r\n  \"aforo\": 2000,\r\n  \"telefono\": 954100005,\r\n  \"correo\": \"contacto@salacartuja.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar/L5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar",
+                "L5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/lugar/L5",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "lugar",
+                "L5"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Concierto",
+      "item": [
+        {
+          "name": "GET",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idConcierto\": \"C10\",\r\n  \"fecha\": \"2027-04-10\",\r\n  \"hora\": \"22:00:00\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto?idLugar=L1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto"
+              ],
+              "query": [
+                {
+                  "key": "idLugar",
+                  "value": "L1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto/C1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto",
+                "C1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ERROR",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto/C99",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto",
+                "C99"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fecha\": \"2027-04-15\",\r\n  \"hora\": \"21:30:00\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto/C10?idLugar=L2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto",
+                "C10"
+              ],
+              "query": [
+                {
+                  "key": "idLugar",
+                  "value": "L2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/concierto/C10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "concierto",
+                "C10"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "TipoEntrada",
+      "item": [
+        {
+          "name": "GET",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"idTipo\": \"T10\",\r\n  \"nombre\": \"vip\",\r\n  \"precio\": 90.0,\r\n  \"cantidadTotal\": 50\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada?idConcierto=C1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada"
+              ],
+              "query": [
+                {
+                  "key": "idConcierto",
+                  "value": "C1"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada/T1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada",
+                "T1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET ERROR",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada/T99",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada",
+                "T99"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "PUT",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"vip backstage\",\r\n  \"precio\": 110.0,\r\n  \"cantidadTotal\": 40\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada/T10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada",
+                "T10"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "DELETE",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/taquiya/tipo_entrada/T10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "taquiya",
+                "tipo_entrada",
+                "T10"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
